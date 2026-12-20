@@ -1,0 +1,1 @@
+Place profile.jpg, assiscan.jpg, maze-bot.jpg, and drowsiness-system.jpg in this folder. See README.md for details.
